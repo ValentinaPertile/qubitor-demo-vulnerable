@@ -20,5 +20,8 @@ Todas las credenciales que aparezcan acá son **inventadas** y visiblemente fals
 | AWS key y token de GitHub falsos | Secretos | C | `config/settings.py`, `.env.example` | ✅ |
 | `hashlib.md5` para contraseñas | Cripto clásica | C | `app/auth.py` | ✅ |
 | RSA de 1024 bits y AES en modo ECB | Cripto clásica | C | `app/crypto_utils.py` | ✅ |
+| AWS key falsa commiteada y borrada en el commit siguiente | Secretos (historial) | C | historial de Git (`config/legacy.py`) | ✅ |
+| Contenedor que corre como root | Configuración | C | `Dockerfile` | ✅ |
+| nginx con TLS 1.0 y 1.1 | Configuración | C | `nginx.conf` | ✅ |
 
 Al plantar una falla, agregarla o marcarla en esta tabla.
